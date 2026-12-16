@@ -3,7 +3,7 @@
 
 package:
   name: r-jobqueue
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: a00e80c037a982903bcaea201390b913ba901b9aa915e75262ce41965c0ebf06
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
